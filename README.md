@@ -36,8 +36,10 @@ I architect enterprise-grade AI systems, focusing on **LLM Observability**, **Au
 <br/>
 [![Innovapath](https://img.shields.io/badge/Innovapath_/_Optum-AI_Engineer-E87722?style=for-the-badge&logo=unh&logoColor=white)](https://www.linkedin.com/in/ramana-gangarao/)
 <br/>
+<!-- Hidden: Atlantis University Experience
 [![Atlantis University](https://img.shields.io/badge/Atlantis_University-Graduate_AI_Research_Assistant-0078D4?style=for-the-badge&logo=openai&logoColor=white)](https://www.linkedin.com/in/ramana-gangarao/)
 <br/>
+-->
 [![Wipro](https://img.shields.io/badge/Wipro-Software_Developer_/_MLOps-005128?style=for-the-badge&logo=wipro&logoColor=white)](https://www.linkedin.com/in/ramana-gangarao/)
 <br/>
 
